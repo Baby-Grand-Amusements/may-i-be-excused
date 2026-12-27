@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>May I Be Excused?</title>
+<meta name="description" content="Supper is at eight. You are strapped to the chair, and they are sure you are their son. A short first-person horror game.">
+<meta property="og:title" content="May I Be Excused?">
+<meta property="og:description" content="Supper is at eight. You are strapped to the chair, and they are sure you are their son. A short first-person horror game.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dills122.github.io/may-i-be-excused/">
+<meta property="og:image" content="https://dills122.github.io/may-i-be-excused/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23150a09'/><path d='M16 4c3 4 4 6 4 8a4 4 0 0 1-8 0c0-2 1-4 4-8z' fill='%23f2b04e'/><rect x='13' y='16' width='6' height='13' fill='%23e8dec6'/></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="The dining room"></canvas>
+<div id="black"></div>
+
+<div id="hud">
+  <i id="dot"></i>
+  <div id="cut"><b><i id="cutp"></i></b><b><i id="cuts"></i></b></div>
+  <p id="mouth">Your mouth is full</p>
+  <p id="hint" role="status"></p>
+  <div id="cap" aria-live="polite"><b id="who"></b><span id="line"></span></div>
+</div>
+<button id="pausebtn" aria-label="Pause">II</button>
+<div id="pads"><button id="bduck">Lean under</button><button id="bact">Eat</button></div>
+
+<section id="menu" class="paper" aria-live="polite"><p id="m1"></p><h2 id="m2"></h2><div id="m3"></div></section>
+
+<section id="carve"><form id="carveform"><label for="carvename">Carve your name</label><input id="carvename" maxlength="14" autocomplete="off" autocapitalize="characters" spellcheck="false"><button>Done</button></form></section>
+
+<section id="ask"><button id="askbtn">“May I be excused?”</button></section>
+
+<section id="end"><div id="endlines"></div></section>
+
+<section id="over" class="panel"><h2 id="o1"></h2><p id="o2"></p><div class="row"><button id="o3" class="card">Sit back down</button><button id="o4" class="plain">Leave the table</button></div></section>
+
+<main id="title" class="panel">
+  <h1>May I Be Excused?</h1>
+  <p>Supper is at eight. You are strapped to the chair. They think you are their son, and they get upset when you do not behave like him.</p>
+  <button id="start" class="card">Sit down</button>
+  <button id="resume" class="plain" hidden></button>
+  <fieldset>
+    <label>Volume <input type="range" min="0" max="1" step=".05" data-opt="volume"></label>
+    <label><input type="checkbox" data-opt="captions"> Captions</label>
+    <label><input type="checkbox" data-opt="soft"> Softer scares, no flashing</label>
+  </fieldset>
+  <small>Headphones make it easier to hear them coming. Contains jump scares, flashing light, body horror and restraint. About ten minutes.</small>
+</main>
+
+<section id="pause" class="panel">
+  <h2>They are waiting</h2>
+  <dl><dt>Look around</dt><dd>Mouse, or drag</dd><dt>Lean under the table</dt><dd>Hold Space or right mouse button</dd><dt>Eat, cut, spit</dt><dd>Left mouse button or E</dd></dl>
+  <fieldset>
+    <label>Volume <input type="range" min="0" max="1" step=".05" data-opt="volume"></label>
+    <label><input type="checkbox" data-opt="captions"> Captions</label>
+    <label><input type="checkbox" data-opt="soft"> Softer scares, no flashing</label>
+  </fieldset>
+  <div class="row"><button id="unpause" class="card">Back to supper</button><button id="quit" class="plain">Give up</button></div>
+</section>
+
+<section id="loading" class="on"><p id="loadtext">Setting the table</p><b><i id="loadbar"></i></b></section>
+
+<script src="js/lines.js"></script>
+<script src="js/supper.js"></script>
+<script src="lib/babylon.js"></script>
+<script src="js/clay.js"></script>
+<script src="js/paint.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/house.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
