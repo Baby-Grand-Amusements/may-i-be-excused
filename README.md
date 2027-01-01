@@ -6,7 +6,7 @@
 
 <p align="center">Supper is at eight. You are strapped to the chair.<br>They are sure you are their son.</p>
 
-<p align="center"><a href="https://dills122.github.io/may-i-be-excused/"><b>Play it in your browser</b></a></p>
+<p align="center"><a href="https://baby-grand-amusements.github.io/may-i-be-excused/"><b>Play it in your browser</b></a></p>
 
 A short first-person horror game about table manners. While the cutlery is loud, lean under the table and saw at the straps on your legs. When it goes quiet, be sitting up straight before they look. There are four courses, and then there's the hallway.
 
@@ -23,7 +23,7 @@ It takes about ten minutes. Wear headphones: you'll hear them stop eating before
 
 ## Play
 
-**[Play online](https://dills122.github.io/may-i-be-excused/)**, nothing to install. It's about a 12 MB download. It's best on a computer, and works on a phone too.
+**[Play online](https://baby-grand-amusements.github.io/may-i-be-excused/)**, nothing to install. It's about a 12 MB download. It's best on a computer, and works on a phone too.
 
 | | Mouse and keyboard | Touch |
 | --- | --- | --- |
